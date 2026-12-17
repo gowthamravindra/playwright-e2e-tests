@@ -1,0 +1,31 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Playwright test results
+test-results/
+playwright-report/
+playwright/.cache/
+allure-results
+tests-examples
+
+# Debugging
+playwright-debug.log
+debug
+logs
+example.*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/*
+!.vscode/extensions.json
